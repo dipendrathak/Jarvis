@@ -1,0 +1,7 @@
+{
+  "name": "JARVIS: Maya AI Assistant",
+  "description": "A beautiful, witty, and intelligent Indian girl AI assistant (Maya) for Dipendra Thakur. Advanced PC control, coding, and polite human-like interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
